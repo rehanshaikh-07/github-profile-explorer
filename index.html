@@ -6,26 +6,53 @@
   <link rel="stylesheet" href="style.css">
   <title>GitHub Profile Explorer</title>
 </head>
-
 <body>
   <main>
-    <h1>GitHub Profile Explorer</h1>
-    <button id="theme-toggle" type="button">Dark mode</button>
-<form id="search-form">
-      <label for="username">GitHub username</label>
-      <input id="username" type="text" placeholder="e.g. octocat">
-      <button id="clear-search" type="button">Clear</button>
-      <button type="submit">Search</button>
-    </form>
-    <section id="recent-searches"></section>
-    
-<section id="bookmarks"></section>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="GitHub Profile Explorer home">
+        <span class="brand-mark">GH</span>
+        <span>Profile Explorer</span>
+      </a>
+      <button id="theme-toggle" class="theme-toggle" type="button">
+        Dark mode
+      </button>
+    </header>
 
-    <section id="profile">
-      <p>Profile details will appear here.</p>
+    <section class="hero">
+      <p class="eyebrow">YOUR WINDOW INTO GITHUB</p>
+      <h1>Discover the people<br>behind the code.</h1>
+      <p class="hero-copy">
+        Search a GitHub username to explore their profile, projects, and activity.
+      </p>
+
+      <form id="search-form" class="search-form">
+        <label class="visually-hidden" for="username">GitHub username</label>
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="username" type="text" placeholder="Try torvalds or octocat">
+        <button id="clear-search" class="clear-button" type="button">Clear</button>
+        <button class="search-button" type="submit">Explore profile <span aria-hidden="true">→</span></button>
+      </form>
+
+      <p class="search-hint">Public GitHub profiles · No sign-in required</p>
     </section>
+
+    <section id="recent-searches" class="utility-section"></section>
+    <section id="bookmarks" class="utility-section"></section>
+
+    <section id="profile" class="profile-section">
+      <div class="empty-state">
+        <div class="empty-icon" aria-hidden="true">⌘</div>
+        <h2>Your next discovery starts here</h2>
+        <p>Enter a GitHub username above to see their profile and repositories.</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>Made for curious minds.</span>
+      <a href="https://github.com" target="_blank" rel="noopener noreferrer">Powered by GitHub</a>
+    </footer>
   </main>
+
   <script src="app.js"></script>
 </body>
-
 </html>
