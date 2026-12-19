@@ -22,8 +22,20 @@ A responsive web app for exploring GitHub profiles and public repositories. Sear
 
 ## Run locally
 
-1. Open a terminal in this project folder.
+1. Open a terminal in the project folder.
 2. Start a local server:
 
    ```sh
    python3 -m http.server 8000
+   ```
+
+3. Open <http://localhost:8000> in your browser.
+
+## Live site
+
+[Open GitHub Profile Explorer](https://rehanshaikh-07.github.io/github-profile-explorer/)
+
+## Data note
+
+Repository statistics are calculated from the repositories returned by GitHub’s public API. Unauthenticated API requests are rate-limited.
+
