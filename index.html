@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>GitHub Profile Explorer</title>
+</head>
+
+<body>
+  <main>
+    <h1>GitHub Profile Explorer</h1>
+    <button id="theme-toggle" type="button">Dark mode</button>
+<form id="search-form">
+      <label for="username">GitHub username</label>
+      <input id="username" type="text" placeholder="e.g. octocat">
+      <button id="clear-search" type="button">Clear</button>
+      <button type="submit">Search</button>
+    </form>
+    <section id="recent-searches"></section>
+    
+<section id="bookmarks"></section>
+
+    <section id="profile">
+      <p>Profile details will appear here.</p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+
+</html>
